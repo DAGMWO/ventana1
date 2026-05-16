@@ -1,0 +1,16 @@
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\bin\Debug\net8.0-windows\ventana1.exe
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\bin\Debug\net8.0-windows\ventana1.deps.json
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\bin\Debug\net8.0-windows\ventana1.runtimeconfig.json
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\bin\Debug\net8.0-windows\ventana1.dll
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\bin\Debug\net8.0-windows\ventana1.pdb
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.Form1.resources
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.csproj.GenerateResource.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.AssemblyInfoInputs.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.AssemblyInfo.cs
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.csproj.CoreCompileInputs.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.dll
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\refint\ventana1.dll
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.pdb
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ventana1.genruntimeconfig.cache
+C:\Users\iedep\Documents\mayo agosto 2026\programacion orientada a eventos\ventana1\ventana1\obj\Debug\net8.0-windows\ref\ventana1.dll
